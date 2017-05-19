@@ -1,0 +1,19 @@
+# Installing Infusion
+
+1. Make sure that you have [.NET Framework 4.6](https://www.microsoft.com/cs-cz/download/details.aspx?id=48130) or newer installed. If you are using Windows 10, you have already .NET Framework 4.6 installed.
+2. Download Infusion [binary distribution](https://github.com/JakubLinhart/Infusion/releases/latest). For example currently there are 3 files on the download page: Infusion-1.0.2-alpha.zip, Source code (zip), Source code (tar.gz). The binary distribution is in file Infusion-1.0.2-alpha.zip. The other files contain Infusion source code.
+3. Unpack the downloaded zip file to a folder, for example c:\Program Files\Infusion.
+4. Infusion requires that you use a client without encryption. If your Ultima Online server allows using 3.x clients, you can download a client without encryption [here](https://ulozto.cz/!9w2rZmJfmcvA/client306m-patches-zip). The zip file contains NoCryptClient.exe. Copy it to your Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\).
+
+# Starting Infusion
+launcher window
+scripts path
+
+# First steps
+say something
+walk
+reloading and editing scripts
+
+# Using Infusion with Injection/Razor/Phoenix/Orion
+
+# Multiclient, low CPU usage and larger view
