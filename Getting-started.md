@@ -1,6 +1,6 @@
 # Installing Infusion
 
-> Warning: Infusion currently supports Third Dawn (3.x) clients only. Other client versions may work as well but I don't test them and you will be most likely you will be disappointed with serious bugs. I would highly appreciate any bug reports.
+> Warning: Infusion currently supports Third Dawn (3.x) clients only. Other client versions may work as well but I don't test them and you will be most likely disappointed with serious bugs.
 
 1. Make sure that you have [.NET Framework 4.6](https://www.microsoft.com/cs-cz/download/details.aspx?id=48130) or newer installed. If you are using Windows 10, you have already .NET Framework 4.6 installed.
 2. Download Infusion [binary distribution](https://github.com/JakubLinhart/Infusion/releases/latest). For example currently there are 3 files on the download page: Infusion-1.0.2-alpha.zip, Source code (zip), Source code (tar.gz). The binary distribution is in Infusion-1.0.2-alpha.zip. The other files contain Infusion source code and you don't need to worry about them.
