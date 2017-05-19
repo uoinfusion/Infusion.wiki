@@ -25,7 +25,7 @@ Infusion starts Ultima Online client by executing `NoCryptClient.exe` from Ultim
 # First steps
 The Infusion main window is a very simple text console. You can see 'journal' from the game and script output. It is the main communication channel with Infusion.
 
-Switch to Infusion window and start typing a message you want your character to say and then press enter.
+Switch to Infusion console and start typing a message you want your character to say and then press enter.
 
 [[getting-started-console.png|Infusion console]]
 [[getting-started-client.png|Ultime Online client window]]
@@ -41,4 +41,4 @@ prints all known command to Infusion console.
 ,help info
 ```
 
-prints `info` command documentation to the Infusion console.
+prints `info` command documentation to the Infusion console. Injection uses very similar way to invoke commands.
