@@ -5,18 +5,22 @@
 1. Make sure that you have [.NET Framework 4.6](https://www.microsoft.com/cs-cz/download/details.aspx?id=48130) or newer installed. If you are using Windows 10, you have already .NET Framework 4.6 installed.
 2. Download Infusion [binary distribution](https://github.com/JakubLinhart/Infusion/releases/latest). For example currently there are 3 files on the download page: Infusion-1.0.2-alpha.zip, Source code (zip), Source code (tar.gz). The binary distribution is in Infusion-1.0.2-alpha.zip. The other files contain Infusion source code and you don't need to worry about them.
 3. Unpack the downloaded zip file to an Infusion installation folder. It can be any folder, for example c:\Program Files\Infusion.
-4. Infusion requires that you use a client without encryption. If your Ultima Online server allows using Third Dawn (3.x) clients, you can download a client without encryption [here](https://ulozto.cz/!9w2rZmJfmcvA/client306m-patches-zip). The zip file contains NoCryptClient.exe. Copy it to your Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\).
+4. Infusion requires that you use a client without encryption. If your Ultima Online server allows using Third Dawn (3.x) clients, you can download a client without encryption [here](https://ulozto.cz/!9w2rZmJfmcvA/client306m-patches-zip). The zip file contains `NoCryptClient.exe`. Copy it to your Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\).
 
 Now, Infusion is ready to launch your Ultima Online client.
 
 # Starting Ultima Online with Infusion
 1. Start `Run.cmd` from the Infusion installation folder (for example c:\Program Files\Infusion). Infusion launcher window appears:
+
 [[getting-started-launcher.png|Infusion launcher]]
+
 2. Put your profile name to `Profile` edit box. The profile name doesn't have any meaning for Infusion and contain any text that is understandable for you. I use this pattern for my profile names: `<server> - <character name>`.
 3. Put an address of you server with port to `Server address`.
-4. `User name` and `Password` fields are optional. Infusion uses them to pre-fill login dialog in Ultima Online client.
-5. Put 
+4. Infusion by default tries to load and execute `startup.csx` file from scripts folder that is part of binary distribution. If Infusion cannot find `startup.csx` file, then this field is empty. If you want to load another script, put an absolute path to the desired script file to the `Initial Script` edit box.
+5. `User name` and `Password` fields are optional. Infusion uses them to pre-fill login dialog in Ultima Online client. 
 6. Click `Launch`.
+
+Infusion starts Ultima Online client by executing `NoCryptClient.exe` from Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\) and you can login to the game as usually.
 
 # First steps
 say something
