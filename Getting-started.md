@@ -41,4 +41,6 @@ prints all known command to Infusion console.
 ,help info
 ```
 
-prints `info` command documentation to the Infusion console. Injection and other tools use very similar way to invoke commands.
+prints `info` command documentation to the Infusion console.
+
+Injection and other tools use very similar way to invoke commands.
