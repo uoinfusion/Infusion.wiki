@@ -23,6 +23,7 @@ Now, Infusion is ready to launch your Ultima Online client.
 Infusion starts Ultima Online client by executing `NoCryptClient.exe` from Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\) and you can login to the game as usually.
 
 # First steps
+The main window Infusion window is very simple text console. You can see 'journal' from the game and output 
 say something
 reloading and editing scripts
 
