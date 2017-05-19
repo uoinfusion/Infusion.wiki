@@ -23,11 +23,22 @@ Now, Infusion is ready to launch your Ultima Online client.
 Infusion starts Ultima Online client by executing `NoCryptClient.exe` from Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\) and you can login to the game as usually.
 
 # First steps
-say something
-reloading and editing scripts
+The Infusion main window is a very simple text console. You can see 'journal' from the game and script output. It is the main communication channel with Infusion.
 
-# Using Infusion with Injection/Razor/Phoenix/Orion
+Switch to Infusion window and start typing a message you want your character to say and then press enter.
 
-# Uninstalling Infusion
+[[getting-started-console.png|Infusion console]]
+[[getting-started-client.png|Ultime Online client window]]
 
-# Multiclient, low CPU usage and larger view
+You can start commands either from Infusion console or Ultima Online client by prefixing the command name with comma, for example:
+```
+,help
+```
+
+prints all known command to Infusion console.
+
+```
+,help info
+```
+
+prints `info` command documentation to the Infusion console.
