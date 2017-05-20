@@ -14,14 +14,14 @@ This runs `,edit` command which opens the integrated editor:
 
 [[scripting-basics-empty-editor.png|Empty editor]]
 
-> Note: if you haven't set the initial script path, you can do that on [[Infusion launcher window|getting-started#starting-ultima-online-client-with-infusion]] or by running command `,load <absolute path to initial script file>`.
+> Note: if you haven't set the initial script path, then Infusion writes an error to the console. You can set initial script on [[Infusion launcher window|getting-started#starting-ultima-online-client-with-infusion]] or by running command `,load <absolute path to initial script file>`.
 
-You can create a new file by using `Ctrl+N` hotkey or you can open already existing script files:
+You can either create a new file by using `Ctrl+N` or you can open already existing script files:
 
 1. Click on vertically oriented `Scripts` tab at the top left border of the editor window.
 1. Double-click a script file from the list, for example `startup.csx`.
 
-You should see a script file similar to this:
+`startup.csx` contains source code similar to this:
 
 ```csharp
 using System;
@@ -42,7 +42,7 @@ Say("Hello World!");
 Say("Good morning!");
 ```
 
-You can press `F5` key and Infusion executes whole script file and the script forces your character to say "Hello World!" and "Good morning!".
+You use `F5` and Infusion executes whole script file and the script forces your character to say "Hello World!" and "Good morning!".
 
 Now, select the first line with "Hello World!" greeting:
 
@@ -52,11 +52,47 @@ Say("Hello World!");
 
 If you press `F5` key. Infusion executes just the selected line and ignores the rest of the script file. Your character says just "Hello World!" this time.
 
-## Commands
+## Creating commands
 
-- How to register command.
-- Command documentation and help
-- changing commands, change method, but command behaves as before the change
+Starting scripts from the text editor is clumsy and barely usable from the game. Commands are there to make it starting script more convenient. You start commands by typing their name prefixed with comma on the Infusion console or from the game client which makes it easy to integrate Infusion commands with "in game" macros.
+
+You already know a command: `,edit` and you can create your own commands.
+
+Let's continue with the previous example and try create a command that drives your character to say two greetings. First we have to move the code to a method:
+
+```csharp
+void SayHello()
+{
+    Say("Hello World!");
+    Say("Good morning!");
+}
+```
+
+If you press F5 now, your character doesn't say anything. Infusion just remembers that there is a method named `SayHello` and what it should do. You can  execute the method from the editor by selecting `SayHello();` and using `F5`:
+
+```csharp
+void SayHello()
+{
+    Say("Hello World!");
+    Say("Good morning!");
+}
+
+SayHello();
+```
+
+Your character says something but  you cannot still start `SayHello` method from the game. Let's replace `SayHello();` and register a new command instead:
+
+```csharp
+void SayHello()
+{
+    Say("Hello World!");
+    Say("Good morning!");
+}
+
+RegisterCommand("say-hello", SayHello);
+```
+
+Now, if you write `,say-hello` from the game, then Infusion executes `SayHello` and you character says both greetings. Congratulation! You have just created your first command.
 
 ## Modifying scripts and commands
 
