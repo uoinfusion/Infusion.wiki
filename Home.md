@@ -1,5 +1,8 @@
+# Infusion
+
 Welcome to the Infusion wiki!
 
-[[GettingSstarted|getting-started]]
+## Getting Started
 
-[[Scripting Basics|Scripting-basics]]
+- [[Getting Started|getting-started]]
+- [[Scripting Basics|Scripting-basics]]
