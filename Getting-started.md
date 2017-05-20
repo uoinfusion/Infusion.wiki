@@ -17,7 +17,7 @@ Now, Infusion is ready to start.
 
 2. Put your profile name to `Profile` edit box. The profile name doesn't have any meaning for Infusion and contain any text that is understandable for you. I use this pattern for my profile names: `<server> - <character name>`.
 3. Put an address of you server with port to `Server address`.
-4. Infusion by default tries to load and execute `startup.csx` file from scripts folder that is part of binary distribution. If Infusion cannot find `startup.csx` file, then this field is empty. If you want to load another script, put an absolute path to the desired script file to the `Initial Script` edit box.
+4. You can use `Initial Script` to load different script at startup for each profile. For example I load `craft.csx` script for my craft character and `mage.csx` for my mage. Infusion by default tries to load and execute `startup.csx` file from scripts folder that is part of binary distribution. If Infusion cannot find `startup.csx` file, then this field is empty.
 5. `User name` and `Password` fields are optional. Infusion uses them to pre-fill login dialog in Ultima Online client. 
 6. Click `Launch`.
 
