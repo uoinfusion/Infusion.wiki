@@ -92,8 +92,27 @@ void SayHello()
 RegisterCommand("say-hello", SayHello);
 ```
 
-Now, if you write `,say-hello` from the game, then Infusion executes `SayHello` and you character says both greetings. Congratulation! You have just created your first command.
+Now, if you write `,say-hello` from the game, then Infusion executes `SayHello` method and you character says both greetings. Congratulation! You have created your first command.
 
 ## Modifying scripts and commands
 
-- `,reload` to reload initial script.
+Let's continue with the previous example.
+
+The message of `say-hello` command is really trivial, maybe even stupid. Let's change it to express something much more clever. Change SayHello method, select just this code and use `F5`:
+
+```csharp
+void SayHello()
+{
+    Say("Infusion is the best!");
+}
+```
+
+Infusion executes the method and notices your changes. Try to run `say-hello` again. Your character says: "Hello World!" and "Good morning!". It is maybe a little bit surprising and confusing, what is going on? Why Infusion ignores your changes?
+
+Infusion still remembers `say-hello` as a call to `SayHello` method with 2 greetings messages. Infusion needs to refresh its memory to accept your changes by re-running command registration (select the text, use `F5`):
+
+```csharp
+RegisterCommand("say-hello", SayHello);
+```
+
+If you suspect Infusion that it ignores your changes, try to run the whole file (`F5` without selected text in the editor) or running `,reload` command either from Infusion console or from the game which reloads the initial script.
