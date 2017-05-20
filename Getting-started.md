@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installing Infusion
 
 > Warning: Infusion currently supports Third Dawn (3.x) clients only. Other client versions may work as well but I don't test them and you will be most likely disappointed with serious bugs.

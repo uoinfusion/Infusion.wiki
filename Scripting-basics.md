@@ -1,5 +1,3 @@
-# Scripting basics
-
 ## Editing scripts
 
 - Infusion supports C# scripts.
