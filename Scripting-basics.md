@@ -98,7 +98,7 @@ Now, if you write `,say-hello` from the game, then Infusion executes `SayHello` 
 
 Let's continue with the previous example.
 
-The message of `say-hello` command is really trivial, maybe even stupid. Let's change it to express something much more clever. Change SayHello method, select just this code and use `F5`:
+The message of `say-hello` command is really trivial, maybe even stupid. Let's change it to express something much more clever. Change `SayHello` method, select just this code and use `F5`:
 
 ```csharp
 void SayHello()
@@ -107,12 +107,22 @@ void SayHello()
 }
 ```
 
-Infusion executes the method and notices your changes. Try to run `say-hello` again. Your character says: "Hello World!" and "Good morning!". It is maybe a little bit surprising and confusing, what is going on? Why Infusion ignores your changes?
+Infusion executes the method and notices your changes.
 
-Infusion still remembers `say-hello` as a call to `SayHello` method with 2 greetings messages. Infusion needs to refresh its memory to accept your changes by re-running command registration (select the text, use `F5`):
+Try to run the method from editor (select the code, use `F5`):
+
+```csharp
+SayHello();
+```
+
+Your character says the right words: "Infusion is the best!". So far so good.
+
+Try to run `,say-hello` command. Your character says: "Hello World!" and "Good morning!". It is maybe a little bit surprising and confusing, what is going on? Why Infusion ignores your changes?
+
+Infusion still remembers `say-hello` as a call to the `SayHello` method with 2 greetings messages. Running  the changed method doesn't affect any dependent commands or other methods. To accept your changes Infusion needs to refresh its memory by re-running command registration:
 
 ```csharp
 RegisterCommand("say-hello", SayHello);
 ```
 
-If you suspect Infusion that it ignores your changes, try to run the whole file (`F5` without selected text in the editor) or running `,reload` command either from Infusion console or from the game which reloads the initial script.
+If you suspect Infusion that it ignores your changes, try to run the whole file (`F5` without selected text in the editor) or running `,reload` command either from Infusion console or from the game. `,reload` command reloads the initial script.
