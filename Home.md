@@ -1,3 +1,4 @@
 Welcome to the Infusion wiki!
 
-[[Getting started|getting-started]]
+[[GettingSstarted|getting-started]]
+[[Scripting Basics|Scripting-basics]]
