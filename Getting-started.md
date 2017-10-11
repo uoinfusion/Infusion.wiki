@@ -3,10 +3,14 @@
 > Warning: Infusion currently supports Third Dawn (3.x) clients only. Other client versions may work as well but I don't test them and you will be most likely disappointed with serious bugs.
 
 1. Make sure that you have [.NET Framework 4.6](https://www.microsoft.com/cs-cz/download/details.aspx?id=48130) or newer installed. If you are using Windows 10, you have already .NET Framework 4.6 installed.
-1. Download Infusion [binary distribution](https://github.com/JakubLinhart/Infusion/releases/latest). For example currently there are 3 files on the download page: Infusion-1.0.2-alpha.zip, Source code (zip), Source code (tar.gz). The binary distribution is in Infusion-1.0.2-alpha.zip. The other files contain Infusion source code and you don't need to worry about them.
-1. Unpack the downloaded zip file to an Infusion installation folder. It can be any folder, for example c:\Program Files\Infusion.
+2. Download Infusion [binary distribution](https://github.com/JakubLinhart/Infusion/releases/latest). For example currently there are 3 files on the download page: Infusion-1.0.2-alpha.zip, Source code (zip), Source code (tar.gz). The binary distribution is in Infusion-1.0.2-alpha.zip. The other files contain Infusion source code and you don't need to worry about them.
+3. Unpack the downloaded zip file to an Infusion installation folder. It can be any folder, for example c:\Program Files\Infusion.
+
 > Note: If you put Infusion to c:\Program Files\Infusion folder, make sure that you have read/write access to Logs and Scripts sub-folders. Infusion modifies files in these folders. It is the same problem as with Desktop folder of Ultima Online client.
-1. Infusion requires that you use a client without encryption. If your Ultima Online server allows using Third Dawn (3.x) clients, you can download a client without encryption [here](https://ulozto.cz/!9w2rZmJfmcvA/client306m-patches-zip). The zip file contains `NoCryptClient.exe`. Copy it to your Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\).
+
+4. Infusion requires that you use a client without encryption. If your Ultima Online server allows using Third Dawn (3.x) clients, you can download a client without encryption [here](https://ulozto.cz/!9w2rZmJfmcvA/client306m-patches-zip). The zip file contains `NoCryptClient.exe`. Copy it to your Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\).
+> Note: SHA-256 checksum of client306m-patches.zip archive is `b8aad641350334b714c567883ef065f44e541b166efd5031efeca4015471af85`. You can verify that nobody
+> has hacked the file and inserted a virus by [comparing SHA-256 checksum](https://superuser.com/a/898377). 
 
 Now, Infusion is ready to start.
 

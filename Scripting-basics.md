@@ -117,7 +117,7 @@ SayHello();
 
 Your character says the right words: "Infusion is the best!". So far so good.
 
-Try to run `,say-hello` command. Your character says: "Hello World!" and "Good morning!". It is maybe a little bit surprising and confusing, what is going on? Why Infusion ignores your changes?
+Try to run `,say-hello` command. Your character says: "Hello World!" and "Good morning!". What is going on? Why Infusion ignores your changes?
 
 Infusion still remembers `say-hello` as a call to the `SayHello` method with 2 greetings messages. Running  the changed method doesn't affect any dependent commands or other methods. To accept your changes Infusion needs to refresh its memory by re-running command registration:
 
