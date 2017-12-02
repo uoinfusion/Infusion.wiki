@@ -1,5 +1,3 @@
-# Commands
-
 Commands are the way how to invoke a scripted action form game or from console.
 
 ## Registering commands
