@@ -1,4 +1,4 @@
 - [[Getting Started|getting-started]]
 - [[Scripting Basics|Scripting-basics]]
 - [[Commands|Commands]]
-- [[Comparison with Injection|Injection]]
+- [[Comparison with Injection|Comparison-with-Injection]]
