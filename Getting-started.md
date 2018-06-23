@@ -28,6 +28,16 @@ Now, Infusion is ready to start.
 
 Infusion starts Ultima Online client by executing `NoCryptClient.exe` from Ultima Online installation folder (typically c:\Program Files\Ultima Online 2D\) and you can login to the game as usually.
 
+## Using Hotride/UOPatcher to enable FPS patch
+
+Infusion doesn't support popular UO client patches like FPS patch. Still you can enable some of these patches using [UOPatcher](https://github.com/Hotride/UOPatcher). To do so, you can watch a [video](https://www.youtube.com/watch?v=hagheyX6Odo) or follow these steps:
+
+1. Download UOMod.dll and UOPatcher.exe from [GitHub](https://github.com/Hotride/UOPatcher/releases) and put them to a folder.
+2. Start Infusion and sign in to game.
+3. Start UOPatcher.exe.
+4. Select game client window in UOPatcher.
+5. Check FPS patch in UOPatcher window.
+
 ## First steps
 
 The Infusion main window is a very simple text console. In this window you can see 'journal' from the game and script output and you can enter your character speech and commands on the input line prefixed with `>>`. It is the main communication channel with Infusion.
